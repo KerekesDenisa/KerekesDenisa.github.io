@@ -1,1 +1,1 @@
-My personal Cv
+My personal CV
